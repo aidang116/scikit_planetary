@@ -1,9 +1,11 @@
+LICENSE
 README.md
 pyproject.toml
 src/scikit_planetary/__init__.py
 src/scikit_planetary/hapke.py
 src/scikit_planetary/noise.py
 src/scikit_planetary/photometry.py
+src/scikit_planetary/porosity.py
 src/scikit_planetary/regularizations.py
 src/scikit_planetary/spectra.py
 src/scikit_planetary/thermal.py
@@ -14,3 +16,10 @@ src/scikit_planetary.egg-info/dependency_links.txt
 src/scikit_planetary.egg-info/requires.txt
 src/scikit_planetary.egg-info/top_level.txt
 tests/test_hapke.py
+tests/test_noise.py
+tests/test_photometry.py
+tests/test_porosity.py
+tests/test_regularizations.py
+tests/test_spectra.py
+tests/test_thermal.py
+tests/test_unmixing.py

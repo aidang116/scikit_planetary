@@ -1,7 +1,7 @@
 """Spectral sampling, smoothing, and diagnostic band parameter utilities."""
 
 import numpy as np
-from numpy.typing import ArrayLike
+from numpy.typing import ArrayLike, NDArray
 
 def sample_smoothed_band(
     wv_vals: ArrayLike,

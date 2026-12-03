@@ -1,7 +1,7 @@
 """Physical property and bulk grain density utilities for planetary materials."""
 
 import numpy as np
-from numpy.typing import ArrayLike
+from numpy.typing import ArrayLike, NDArray
 
 
 def calculate_grain_density(
