@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "scikit-planetary"
-version = "0.1.0"
+version = "0.1.1"
 description = "Planetary science toolkit"
 requires-python = ">=3.8"
 license = { text = "MIT" }
@@ -34,5 +34,4 @@ testpaths = ["tests"]
 addopts = "-v --import-mode=importlib"
 
 [project.urls]
-Homepage = "https://github.com"
-Repository = "https://github.com"
+Repository = "https://github.com/aidang116/scikit_planetary"
